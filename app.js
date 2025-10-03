@@ -81,11 +81,12 @@ function renderTodo() {
           } 
             onclick="toggleTodo(${todo.id})"
           />
-          <span class="text-lg ${
-            todo.isCompleted ? "line-through text-gray-500" : "text-gray-800"
-          }">
-            ${todo.text}
-          </span>
+        <span class="text-lg break-words max-w-[250px] ${
+          todo.isCompleted ? "line-through text-gray-500" : "text-gray-800"
+        }">
+  ${todo.text}
+</span>
+
         </div>
 
         <div class="flex gap-2">
